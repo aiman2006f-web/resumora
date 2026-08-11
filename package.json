@@ -1,0 +1,8 @@
+{
+  "name": "resume-teal-ai",
+  "version": "1.0.0",
+  "description": "AI-assisted resume review workspace",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "multer": "^2.0.2" }
+}
